@@ -1,0 +1,3 @@
+GitHub on veebipõhine teenus, mis pakub versioonihaldust ja koostöövõimalusi tarkvaraarenduses. See põhineb Gitil, mis on loodud koodiversioonide jälgimiseks. GitHub võimaldab arendajatel hoida oma koodiprojektid veebis, jagada neid teistega ning teha koostööd erinevates projektides.
+
+GitHubi kasutavad arendajad, meeskonnad ja organisatsioonid üle kogu maailma, et arendada tarkvara, hallata koodibaase, teha muudatusi ja jälgida projekti arengut. See on väga populaarne avatud lähtekoodiga projektide jaoks ja on üks suurimaid koodihaldusplatvorme maailmas.
